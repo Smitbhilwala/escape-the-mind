@@ -1,0 +1,116 @@
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #16002e, #3b176d);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #251044;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #000;
+}
+
+h1 {
+    color: #d7a8ff;
+}
+
+button {
+    padding: 12px 22px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #a855f7;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #7e22ce;
+}
+
+/* HOW TO PLAY */
+.rules-box {
+    margin: 20px 0;
+    padding: 12px;
+    background: #351b58;
+    border-radius: 10px;
+}
+
+#rulesBtn {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    font-size: 18px;
+}
+
+#rules p {
+    text-align: left;
+    margin: 12px 5px;
+    line-height: 1.5;
+}
+
+.hide {
+    display: none;
+}
+
+/* GAME INFORMATION */
+.info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background: #351b58;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+/* PUZZLE */
+.puzzle {
+    background: #351b58;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.clue {
+    background: #49256e;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 7px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+input {
+    width: 85%;
+    padding: 12px;
+    margin: 15px 0;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+#message {
+    font-weight: bold;
+    min-height: 24px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .info {
+        gap: 8px;
+    }
+}

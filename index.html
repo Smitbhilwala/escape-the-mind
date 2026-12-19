@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESCAPE THE MIND</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="container">
+        <h1>🧠 ESCAPE THE MIND</h1>
+        <p>Challenge your brain and escape!</p>
+
+        <div class="rules-box">
+            <button id="rulesBtn" onclick="toggleRules()">
+                How to Play <span id="arrow">▼</span>
+            </button>
+
+            <div id="rules" class="hide">
+                <p>❤️ Start with 3 lives.</p>
+                <p>⏱️ Total time: 5 minutes.</p>
+                <p>❌ Every wrong answer costs 1 life.</p>
+                <p>⭐ Every correct answer earns 100 points.</p>
+                <p>🧩 Complete all 5 levels to win.</p>
+                <p>🎲 Different random puzzles every game.</p>
+                <p>💀 Lose all lives or time to end the game.</p>
+            </div>
+        </div>
+
+        <button onclick="startGame()">START GAME</button>
+    </div>
+
+
+    <!-- GAME PAGE -->
+    <div id="play" class="container hide">
+        <h1>ESCAPE THE MIND</h1>
+
+        <div class="info">
+            <p>⏱️ <span id="timer">05:00</span></p>
+            <p>❤️ <span id="lives">3</span></p>
+            <p>⭐ <span id="score">0</span></p>
+        </div>
+
+        <h2 id="levelTitle"></h2>
+
+        <div class="puzzle">
+            <h3 id="question"></h3>
+            <div id="clues"></div>
+
+            <input type="text" id="answer"
+                placeholder="Enter your answer">
+
+            <button onclick="checkAnswer()">SUBMIT</button>
+            <p id="message"></p>
+        </div>
+    </div>
+
+
+    <!-- RESULT PAGE -->
+    <div id="result" class="container hide">
+        <h1 id="resultTitle"></h1>
+        <h2 id="resultText"></h2>
+        <p>Final Score: <span id="finalScore"></span></p>
+
+        <button onclick="startGame()">PLAY AGAIN</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
